@@ -1,0 +1,10 @@
+framework: go
+database: postgres
+health_check_path: /health
+app_port_env: PORT
+app_port: 8080
+
+app_entrypoint: ./app
+
+extra_services:
+  - redis

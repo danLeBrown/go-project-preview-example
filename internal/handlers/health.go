@@ -11,7 +11,7 @@ import (
 // Health registers liveness: GET /health returns 200 and {"status":"ok"}.
 func Health(r *gin.Engine) {
 	r.GET("/health", func(c *gin.Context) {
-		c.JSON(http.StatusOK, gin.H{"status": "ok"})
+		c.JSON(http.StatusOK, gin.H{"status": "ok", "project": "go-project-preview-example"})
 	})
 }
 
